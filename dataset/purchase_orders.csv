@@ -1,0 +1,21 @@
+po_id,po_date,supplier_code,supplier_name,sku_code,product_name,quantity_ordered,unit_cost_mwk,total_cost_mwk,expected_delivery,status,destination_godown
+PO-00001,2025-03-06,SUP001,Unilever Malawi Ltd,BB-500,Blue Band Margarine 500g,420,2296,964320,2025-03-20,received,BLT-WH
+PO-00002,2025-03-04,SUP005,Illovo Sugar Malawi Ltd,KC-SL-1KG,Kings Choice Coarse Salt 1kg,1089,528,574992,2025-03-11,partially_received,BLT-WH
+PO-00003,2025-03-07,SUP005,Illovo Sugar Malawi Ltd,FC-MF-5KG,Family Choice Maize Flour 5kg,549,3468,1903932,2025-03-14,partially_received,BLT-WH
+PO-00004,2025-03-03,SUP003,ETG Export Trading Group,JW-FD-500,Juwisy Fruit Drink 500ml,1068,720,768960,2025-03-13,received,BLT-WH
+PO-00005,2025-03-07,SUP001,Unilever Malawi Ltd,BB-250,Blue Band Margarine 250g,592,1271,752432,2025-03-21,received,BLT-WH
+PO-00006,2025-04-09,SUP002,Castel Malawi Ltd,JB-EN-250,Jimbo Energy Drink 250ml,816,900,734400,2025-04-16,received,BLT-WH
+PO-00007,2025-04-02,SUP005,Illovo Sugar Malawi Ltd,KC-SL-1KG,Kings Choice Coarse Salt 1kg,1124,528,593472,2025-04-09,partially_received,BLT-WH
+PO-00008,2025-04-02,SUP005,Illovo Sugar Malawi Ltd,FC-MF-5KG,Family Choice Maize Flour 5kg,650,3468,2254200,2025-04-09,received,BLT-WH
+PO-00009,2025-04-14,SUP001,Unilever Malawi Ltd,BT-CF-375,Big Tree Cornflakes 375g,429,2880,1235520,2025-04-28,received,BLT-WH
+PO-00010,2025-04-07,SUP001,Unilever Malawi Ltd,BB-250,Blue Band Margarine 250g,792,1271,1006632,2025-04-21,received,BLT-WH
+PO-00011,2025-05-09,SUP003,ETG Export Trading Group,WC-EN-250,Wild Cat Energy Drink 250ml,979,1036,1014244,2025-05-19,pending,LLW-WH
+PO-00012,2025-05-01,SUP004,Packaging Industries Malawi,NN-DI-SM,Nip Nap Baby Diapers S/M Pk12,407,3570,1452990,2025-05-22,received,BLT-WH
+PO-00013,2025-05-05,SUP002,Castel Malawi Ltd,JB-EN-250,Jimbo Energy Drink 250ml,948,900,853200,2025-05-12,in_transit,LLW-WH
+PO-00014,2025-05-12,SUP001,Unilever Malawi Ltd,BB-500,Blue Band Margarine 500g,414,2296,950544,2025-05-26,in_transit,LLW-WH
+PO-00015,2025-05-07,SUP001,Unilever Malawi Ltd,BT-CF-375,Big Tree Cornflakes 375g,430,2880,1238400,2025-05-21,pending,BLT-WH
+PO-00016,2025-06-03,SUP003,ETG Export Trading Group,JW-FD-500,Juwisy Fruit Drink 500ml,872,720,627840,2025-06-13,partially_received,LLW-WH
+PO-00017,2025-06-04,SUP003,ETG Export Trading Group,WC-EN-250,Wild Cat Energy Drink 250ml,1154,1036,1195544,2025-06-14,partially_received,BLT-WH
+PO-00018,2025-06-11,SUP005,Illovo Sugar Malawi Ltd,KC-SL-1KG,Kings Choice Coarse Salt 1kg,1185,528,625680,2025-06-18,pending,BLT-WH
+PO-00019,2025-06-02,SUP004,Packaging Industries Malawi,NN-DI-SM,Nip Nap Baby Diapers S/M Pk12,356,3570,1270920,2025-06-23,confirmed,BLT-WH
+PO-00020,2025-06-10,SUP001,Unilever Malawi Ltd,BB-250,Blue Band Margarine 250g,678,1271,861738,2025-06-24,received,LLW-WH

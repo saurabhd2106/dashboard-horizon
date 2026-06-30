@@ -1,0 +1,19 @@
+sku_code,product_name,category,unit,wholesale_price,cogs,reorder_qty,reorder_level
+BB-500,Blue Band Margarine 500g,Spreads,500g tub,2800,2296,200,50
+BB-250,Blue Band Margarine 250g,Spreads,250g tub,1550,1271,300,80
+JB-SD-300,Jimbo Soft Drink 300ml,Beverages,300ml bottle,650,507,500,120
+JB-SD-1L,Jimbo Soft Drink 1L,Beverages,1L bottle,1800,1404,300,80
+JB-EN-250,Jimbo Energy Drink 250ml,Beverages,250ml can,1200,900,400,100
+JW-FD-500,Juwisy Fruit Drink 500ml,Beverages,500ml bottle,900,720,400,100
+BR-MT-300,Brothers Mock-tail 300ml,Beverages,300ml bottle,1100,836,300,80
+BR-SD-300,Brothers Soft Drink 300ml,Beverages,300ml bottle,700,546,500,120
+WC-EN-250,Wild Cat Energy Drink 250ml,Beverages,250ml can,1400,1036,400,100
+NN-DI-SM,Nip Nap Baby Diapers S/M Pk12,Baby Care,Pack of 12,4200,3570,150,40
+NN-DI-LG,Nip Nap Baby Diapers L/XL Pk10,Baby Care,Pack of 10,4800,4080,100,30
+KC-SL-1KG,Kings Choice Coarse Salt 1kg,Staples,1kg bag,600,528,600,150
+KC-SF-500,Kings Choice Fine Salt 500g,Staples,500g bag,380,334,600,150
+FC-MF-2KG,Family Choice Maize Flour 2kg,Staples,2kg bag,2200,1496,500,120
+FC-MF-5KG,Family Choice Maize Flour 5kg,Staples,5kg bag,5100,3468,400,100
+FC-MF-10KG,Family Choice Maize Flour 10kg,Staples,10kg bag,9800,6664,200,60
+BT-CF-375,Big Tree Cornflakes 375g,Cereals,375g box,3600,2880,200,50
+BT-CF-750,Big Tree Cornflakes 750g,Cereals,750g box,6800,5440,150,40

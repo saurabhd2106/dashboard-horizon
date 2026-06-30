@@ -1,0 +1,27 @@
+customer_code,customer_name,branch,route_code,credit_limit,customer_type,payment_terms_days
+C001,Shoprite Limbe,Blantyre,BLT-1,2500000,formal_retail,30
+C002,Peoples Trading Limbe,Blantyre,BLT-1,1800000,formal_retail,30
+C003,Kaluwa Cash and Carry,Blantyre,BLT-1,1200000,cash_carry,30
+C004,Chilomoni Traders,Blantyre,BLT-1,800000,wholesaler,21
+C005,Limbe Wholesale Dealers,Blantyre,BLT-1,600000,wholesaler,21
+C006,Chiradzulu General Store,Blantyre,BLT-1,400000,wholesaler,14
+C007,Game Stores Blantyre,Blantyre,BLT-2,3000000,formal_retail,30
+C008,City Cash and Carry,Blantyre,BLT-2,1500000,cash_carry,30
+C009,Mphatso General Dealers,Blantyre,BLT-2,600000,wholesaler,21
+C010,Chikwawa Road Wholesalers,Blantyre,BLT-2,500000,wholesaler,21
+C011,Blantyre Mini Mart,Blantyre,BLT-2,350000,informal,14
+C012,Ndirande Wholesale,Blantyre,BLT-3,400000,informal,21
+C013,Chisomo Wholesalers,Blantyre,BLT-3,300000,informal,14
+C014,Chilomoni Market Traders,Blantyre,BLT-3,250000,informal,14
+C015,Ndirande Corner Store,Blantyre,BLT-3,200000,informal,14
+C016,Zingwangwa Traders,Blantyre,BLT-3,180000,informal,14
+C017,Shoprite Lilongwe,Lilongwe,LLW-1,2500000,formal_retail,30
+C018,Old Town Cash and Carry,Lilongwe,LLW-1,1000000,cash_carry,30
+C019,Area 18 Wholesale,Lilongwe,LLW-1,700000,wholesaler,21
+C020,Lilongwe Fresh Grocers,Lilongwe,LLW-1,500000,wholesaler,21
+C021,Area 13 Traders,Lilongwe,LLW-1,350000,informal,14
+C022,Capital Centre Grocers,Lilongwe,LLW-2,900000,wholesaler,30
+C023,Kanengo Trading Co,Lilongwe,LLW-2,700000,wholesaler,21
+C024,Area 25 Wholesalers,Lilongwe,LLW-2,350000,informal,14
+C025,Kanengo Industrial Traders,Lilongwe,LLW-2,280000,informal,14
+C026,Bwaila Market Wholesalers,Lilongwe,LLW-2,220000,informal,14

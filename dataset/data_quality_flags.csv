@@ -1,0 +1,6 @@
+flag_id,detected_at,flag_type,source_value,canonical_value,voucher_id,resolution,resolved
+DQ-001,2024-01-08,product_name_variant,FC Maize Flour 5 Kg,Family Choice Maize Flour 5kg,HGL/BLT/24-25/000003,mapped_via_lookup_table,YES
+DQ-002,2024-01-10,customer_name_variant,Shop Rite Blantyre,Game Stores Blantyre,HGL/BLT/24-25/000007,mapped_via_lookup_table,YES
+DQ-003,2024-01-11,missing_route_code,,BLT-1,HGL/BLT/24-25/000009,pending_client_confirmation,NO
+DQ-004,2024-01-02,zero_value_voucher,0,excluded,HGL/BLT/24-25/000001,excluded_from_revenue_totals,YES
+DQ-005,2025-03-31,inventory_adjustment,-8 units FC-MF-5KG,blind_count_variance,ADJ-2025-03-BLIND-COUNT,logged_awaiting_approval,NO

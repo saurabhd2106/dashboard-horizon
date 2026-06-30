@@ -1,0 +1,8 @@
+# Dependencies for the data loader and Superset provisioning scripts.
+# The Superset image already ships pandas, sqlalchemy and requests; these pins
+# matter mainly when running the scripts directly on a host (outside Docker).
+pandas>=1.5
+SQLAlchemy>=1.4
+psycopg2-binary>=2.9
+requests>=2.28
+python-dotenv>=1.0

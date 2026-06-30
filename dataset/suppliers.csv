@@ -1,0 +1,6 @@
+supplier_code,supplier_name,product_category,lead_time_days,country
+SUP001,Unilever Malawi Ltd,Spreads,14,Malawi
+SUP002,Castel Malawi Ltd,Beverages,7,Malawi
+SUP003,ETG Export Trading Group,Beverages,10,Malawi
+SUP004,Packaging Industries Malawi,Baby Care,21,Malawi
+SUP005,Illovo Sugar Malawi Ltd,Staples,7,Malawi

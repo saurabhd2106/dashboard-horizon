@@ -1,0 +1,6 @@
+user_id,username,display_name,role,branch_access,route_access,dashboards
+USR-001,demo_md,Managing Director,MD,All,All,"Executive,Sales,Inventory,Finance,Debtors,Data Quality"
+USR-002,demo_blantyre_mgr,Blantyre Branch Manager,Branch Manager,Blantyre,"BLT-1,BLT-2,BLT-3","Sales,Inventory,Debtors"
+USR-003,demo_lilongwe_mgr,Lilongwe Branch Manager,Branch Manager,Lilongwe,"LLW-1,LLW-2","Sales,Inventory,Debtors"
+USR-004,demo_finance,Finance Manager,Finance,All,All,"Executive,Finance,Debtors"
+USR-005,demo_sales_blt1,Chisomo Banda (Sales Rep),Sales Rep,Blantyre,BLT-1,Sales
